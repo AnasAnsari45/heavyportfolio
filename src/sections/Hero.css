@@ -1,0 +1,92 @@
+/* Hero Section V2 - Mitchell Sparrow & Sawad Fusion */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 900px; /* Forces tight horizontal bounds for extreme whitespace left & right */
+}
+
+.hero-badge {
+  font-size: 0.9rem;
+  letter-spacing: 0.3em;
+  color: var(--accent);
+  margin-bottom: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.hero-title {
+  margin-bottom: 2rem;
+  color: var(--text-main);
+  animation: fadeInUp 0.8s ease-out 0.1s both;
+}
+
+.typewriter-container {
+  display: block;
+  font-size: clamp(1.5rem, 3.5vw, 3.5rem);
+  font-weight: 500;
+  color: var(--text-muted);
+  min-height: 4.5rem; /* Prevents layout shift during typing */
+  margin-top: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  max-width: 600px;
+  margin: 0 auto 3rem;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+/* Darpan Jain style Ambient Vignette */
+.vignette-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(circle at center, transparent 30%, rgba(8, 8, 8, 0.9) 100%);
+  z-index: 1; /* Sits above particles, below content */
+  pointer-events: none;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .typewriter-container {
+    min-height: 8rem; /* Lines wrap on mobile */
+  }
+}

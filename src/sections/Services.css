@@ -1,0 +1,71 @@
+/* Services V2 - Brutalist/Minimalist Grid */
+.service-section {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.service-header-wrapper {
+  margin-bottom: 5rem;
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 2rem;
+}
+
+.service-brutalist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 3rem;
+}
+
+.service-brutalist-card {
+  background: var(--surface-dark);
+  padding: 3rem;
+  border-radius: 24px;
+  border: 1px solid var(--border-light);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-brutalist-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2.5rem;
+}
+
+.service-icon {
+  color: var(--accent);
+}
+
+.card-number {
+  font-family: 'Plus Jakarta Sans', monospace;
+  font-weight: 700;
+  color: var(--border-light);
+  font-size: 1.25rem;
+}
+
+.brutal-title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-main);
+  letter-spacing: -0.03em;
+}
+
+.brutal-desc {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .service-brutalist-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

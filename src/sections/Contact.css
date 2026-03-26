@@ -1,0 +1,101 @@
+/* Contact / Footer V2 */
+.contact-section {
+  padding-top: 8rem;
+  padding-bottom: 3rem;
+  border-top: 1px solid var(--border-light);
+  background: var(--surface-dark);
+}
+
+.contact-massive {
+  margin-bottom: 10rem;
+}
+
+.contact-massive h2 {
+  font-size: 1.5rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.email-huge {
+  font-size: clamp(2rem, 4.5vw, 6rem);
+  font-weight: 800;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  white-space: nowrap;
+}
+
+.arrow-icon {
+  color: var(--accent);
+  transition: transform 0.4s ease;
+}
+
+.email-huge:hover .arrow-icon {
+  transform: translateX(30px) scale(1.2);
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border-light);
+  padding-top: 3rem;
+  gap: 2rem;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 3rem;
+}
+
+.footer-nav a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.footer-cr {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.calendly-wrapper {
+  margin-bottom: 8rem;
+  border-top: 1px solid var(--border-light);
+  padding-top: 4rem;
+}
+
+.calendly-title {
+  font-size: 1.5rem;
+  color: var(--text-main);
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.calendly-widget-container {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  background: var(--bg-color);
+}
+
+@media (max-width: 768px) {
+  .email-huge {
+    font-size: clamp(1.2rem, 6vw, 1.8rem);
+  }
+  .arrow-icon {
+    display: none;
+  }
+  .footer-links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-nav {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
