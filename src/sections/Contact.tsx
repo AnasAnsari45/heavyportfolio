@@ -16,7 +16,7 @@ export default function Contact() {
             href="https://wa.me/923312199005"
             target="_blank"
             rel="noreferrer"
-            className="btn btn-outline whatsapp-btn"
+            className="btn btn-primary whatsapp-btn"
           >
             <MessageCircle size={20} /> Connect on WhatsApp
           </a>
