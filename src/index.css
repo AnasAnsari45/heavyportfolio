@@ -93,6 +93,7 @@ p {
 
 .btn-primary:hover {
   background: #aae020;
+  color: var(--accent);
   transform: translateY(-2px);
 }
 
