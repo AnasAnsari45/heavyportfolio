@@ -1,4 +1,4 @@
-import { Mail, ArrowRight } from 'lucide-react';
+import { Mail, ArrowRight, MessageCircle } from 'lucide-react';
 import { InlineWidget } from 'react-calendly';
 import './Contact.css';
 
@@ -11,6 +11,14 @@ export default function Contact() {
           <h2>Let's Talk.</h2>
           <a href="mailto:anasjawed45@gmail.com" className="email-huge">
             anasjawed45@gmail.com <ArrowRight size={48} className="arrow-icon" />
+          </a>
+          <a
+            href="https://wa.me/923312199005"
+            target="_blank"
+            rel="noreferrer"
+            className="whatsapp-btn"
+          >
+            <MessageCircle size={22} /> Connect with me on WhatsApp
           </a>
         </div>
         
@@ -34,6 +42,9 @@ export default function Contact() {
             </a>
             <a href="mailto:anasjawed45@gmail.com">
               <Mail size={20} style={{ marginRight: '0.5rem' }} /> Email
+            </a>
+            <a href="https://wa.me/923312199005" target="_blank" rel="noreferrer">
+              <MessageCircle size={20} style={{ marginRight: '0.5rem' }} /> WhatsApp
             </a>
           </div>
           <div className="footer-cr">
